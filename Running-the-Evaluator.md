@@ -1,1 +1,16 @@
 # Environmental Variables
+
+| Key  | Type | Description |
+| ------------- | ------------- | ------------- |
+| edu.cuny.hunter.log.evaluation.useLogCategory  | boolean  | Treat CONFIG/WARNING/SEVERE log levels as category and not traditional levels. |
+| edu.cuny.hunter.log.evaluation.useLogCategoryWithConfig  | boolean  | Treat CONFIG log level as a category and not a traditional level.  |
+| edu.cuny.hunter.log.evaluation.notLowerLogLevelInCatchBlock  | boolean  | Never lower the logging level of logging statements within catch blocks.  |
+| edu.cuny.hunter.log.evaluation.useGitHistory | boolean  | Traverse git history to rejuvenate log levels.  |
+
+# Configuration File
+
+A file named `eval.properties` can be placed at the project root. The following keys are available:
+
+| Key  | Type | Description |
+| ------------- | ------------- | ------------- |
+| NToUseForCommits  | boolean  | The maximal number of commits the tool will analyze. |
