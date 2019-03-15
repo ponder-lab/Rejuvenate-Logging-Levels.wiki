@@ -18,4 +18,4 @@ A file named `eval.properties` can be placed at the project root. The following 
 
 | Key  | Type | Description |
 | ------------- | ------------- | ------------- |
-| NToUseForCommits  | boolean  | The maximal number of commits the tool will analyze. |
+| NToUseForCommits  | int  | The maximal number of commits the tool will analyze. |
