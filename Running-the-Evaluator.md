@@ -11,6 +11,7 @@ https://github.com/JorisAerts/Eclipse-Environment-Variables
 | edu.cuny.hunter.log.evaluation.notLowerLogLevelInCatchBlock  | boolean  | Never lower the logging level of logging statements within catch blocks.  |
 | edu.cuny.hunter.log.evaluation.useGitHistory | boolean  | Traverse git history to rejuvenate log levels.  |
 | edu.cuny.hunter.log. evaluation.checkIfCondition | boolean  | Do not change a log level in a logging statement if there exists an immediate if statement whose condition contains a log level.  |
+| edu.cuny.hunter.log.evaluation.notLowerLogLevelInIfStatement | boolean  | Never lower the logging level of logging statements within immediate if statements. |
 
 # Configuration File
 
