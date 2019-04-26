@@ -1,8 +1,10 @@
-# Install Environmental Variables
+# Tips on running the evaluator plug-in
+
+## Install Environmental Variables
 
 https://github.com/JorisAerts/Eclipse-Environment-Variables
 
-# Environmental Variables
+## Environmental Variables
 
 | Key  | Type | Description |
 | ------------- | ------------- | ------------- |
@@ -13,7 +15,7 @@ https://github.com/JorisAerts/Eclipse-Environment-Variables
 | edu.cuny.hunter.log.evaluation.notLowerLogLevelInIfStatement | boolean  | Never lower the logging level of logging statements within immediate if statements. |
 | edu.cuny.hunter.log. evaluation.checkIfCondition | boolean  | Do not change a log level in a logging statement if there exists an immediate if statement whose condition contains a log level.  |
 
-# Configuration File
+## Configuration File
 
 A file named `eval.properties` can be placed at the project root. The following keys are available:
 
