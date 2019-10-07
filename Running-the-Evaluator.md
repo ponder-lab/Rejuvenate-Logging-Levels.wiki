@@ -14,7 +14,7 @@ https://github.com/JorisAerts/Eclipse-Environment-Variables
 | edu.cuny.hunter.log.evaluation.notLowerLogLevelInCatchBlock  | boolean  | Never lower the logging level of logging statements within catch blocks.  |
 | edu.cuny.hunter.log.evaluation.notLowerLogLevelInIfStatement | boolean  | Never lower the logging level of logging statements within immediate if statements. |
 | edu.cuny.hunter.log.evaluation.notLowerLogLevelWithKeywords | boolean  | Never lower logs with particular keywords in their log messages.|
-| edu.cuny.hunter.log.evaluation.notRaiseLogLevelWithKeywords | boolean  | Never raise logs with particular keywords in their log messages.|
+| edu.cuny.hunter.log.evaluation.notRaiseLogLevelWithoutKeywords | boolean  | Never raise logs without particular keywords in their log messages.|
 | edu.cuny.hunter.log.evaluation.checkIfCondition | boolean  | Do not change a log level in a logging statement if there exists an immediate if statement whose condition contains a log level.  |
 
 ## Configuration File
