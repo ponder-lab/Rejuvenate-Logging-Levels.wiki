@@ -16,6 +16,7 @@ https://github.com/JorisAerts/Eclipse-Environment-Variables
 | edu.cuny.hunter.log.evaluation.notLowerLogLevelWithKeywords | boolean  | Never lower logs with particular keywords in their log messages.|
 | edu.cuny.hunter.log.evaluation.notRaiseLogLevelWithoutKeywords | boolean  | Never raise logs without particular keywords in their log messages.|
 | edu.cuny.hunter.log.evaluation.checkIfCondition | boolean  | Do not change a log level in a logging statement if there exists an immediate if statement whose condition contains a log level.  |
+| edu.cuny.hunter.log.evaluation.maxTransDistance | int  | Adjust transformations if their transformation distance is over maximum transformation distance.  |
 
 ## Configuration File
 
