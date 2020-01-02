@@ -12,7 +12,7 @@ https://github.com/JorisAerts/Eclipse-Environment-Variables
 | edu.cuny.hunter.log.evaluation.useLogCategory  | boolean  | Treat CONFIG/WARNING/SEVERE log levels as category and not traditional levels. |
 | edu.cuny.hunter.log.evaluation.useLogCategoryWithConfig  | boolean  | Treat CONFIG log level as a category and not a traditional level.  |
 | edu.cuny.hunter.log.evaluation.notLowerLogLevelInCatchBlock  | boolean  | Never lower the logging level of logging statements within catch blocks.  |
-| edu.cuny.hunter.log.evaluation.notLowerLogLevelInIfStatement | boolean  | Never lower the logging level of logging statements within immediate if statements. |
+| edu.cuny.hunter.log.evaluation.notLowerLogLevelInIfStatement | boolean  | Never lower the logging level of logging statements within immediate if statements without an else clause (i.e., guarded) . |
 | edu.cuny.hunter.log.evaluation.notLowerLogLevelWithKeywords | boolean  | Never lower logs with particular keywords in their log messages.|
 | edu.cuny.hunter.log.evaluation.notRaiseLogLevelWithoutKeywords | boolean  | Never raise logs without particular keywords in their log messages.|
 | edu.cuny.hunter.log.evaluation.checkIfCondition | boolean  | Do not change a log level in a logging statement if there exists an immediate if statement whose condition contains a log level.  |
