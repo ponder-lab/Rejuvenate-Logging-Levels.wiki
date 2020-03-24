@@ -1,4 +1,4 @@
-Update automatically using maven:
+Update automatically using maven where `new_version` is the desired new version number:
 ```bash
 mvn -Dtycho.mode=maven org.eclipse.tycho:tycho-versions-plugin:set-version -DnewVersion=new_version-SNAPSHOT
 
